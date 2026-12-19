@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/Luzifer/go_helpers/backoff v0.5.4
 	github.com/Luzifer/rconfig/v2 v2.6.4
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/sirupsen/logrus v1.10.2
 )
 
